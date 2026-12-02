@@ -30,7 +30,7 @@ Folder halaman memakai `index.html` agar URL-nya ringkas, misalnya `/layanan/cnc
 2. Ganti foto Unsplash dengan foto mesin, proses, dan hasil kerja perusahaan. Foto yang terpasang sekarang hanya gambar contoh, bukan dokumentasi pekerjaan perusahaan.
 3. Spesifikasi layanan sudah dicantumkan: PVC 3–6 mm, ACP 3–4 mm, MDF 3 mm, dan plat besi 1,2–3 mm. Lengkapi area layanan serta jam operasional pada halaman Tentang Kami.
 4. Nomor WhatsApp Fannani AOC sudah diatur di `assets/js/main.js` sebagai `6282217429900`; ubah jika nomor kontak berubah. Form kontak kemudian membuka WhatsApp dengan pesan yang disusun dari isian pengunjung.
-5. Setelah domain final tersedia, isi `sitemap.xml` dengan URL publik berformat absolut dan tambahkan alamat sitemap di `robots.txt`. Jangan menerbitkan URL contoh.
+5. Domain `https://fannaniaoc.xo.je` sudah dipasang pada canonical, `robots.txt`, dan `sitemap.xml`. File verifikasi Google Search Console `google4efd4a02e231c2b2.html` harus tetap berada di root website.
 
 ## Publikasi
 
