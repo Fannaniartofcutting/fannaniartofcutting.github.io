@@ -87,9 +87,14 @@ Sebelum domain ditentukan, `robots.txt` dan `sitemap.xml` dapat tetap kosong. Ja
 
 ### InfinityFree
 
-1. Unggah isi website ke folder `htdocs`/`public_html` domain, termasuk `index.html`, `assets/`, folder halaman, `robots.txt`, dan `sitemap.xml`.
-2. Jangan unggah folder proyek induk sehingga URL tidak mendapat segmen folder tambahan.
-3. Setelah unggahan, kunjungi halaman yang diubah. Muat ulang tanpa cache jika browser masih menampilkan versi lama.
+1. Workflow otomatis tersedia di `.github/workflows/deploy-infinityfree.yml`; workflow berjalan saat ada push ke branch `main`.
+2. Di GitHub, buka **Settings → Secrets and variables → Actions**. Buat repository secrets `FTP_SERVER` (`ftpupload.net`), `FTP_USERNAME`, dan `FTP_PASSWORD` dari bagian FTP Details InfinityFree.
+3. Buat repository variable `FTP_SERVER_DIR` dengan direktori tujuan yang tepat, misalnya `/htdocs/` atau `/namadomain/htdocs/` sesuai lokasi domain di akun FTP. Nilainya harus berakhir dengan `/`.
+4. Workflow menggunakan FTPS pada port 21. Setelah secret dan variable dibuat, jalankan workflow **Deploy to InfinityFree** dari tab **Actions**, atau push perubahan baru ke `main`.
+5. Jangan unggah folder pembungkus proyek. Workflow mengirim isi situs ke direktori tujuan dan mengecualikan dokumentasi serta halaman belajar.
+6. Setelah deployment berhasil, kunjungi domain dan muat ulang tanpa cache jika browser masih menampilkan versi lama.
+
+Jangan pernah menaruh password FTP di berkas proyek, commit, atau log Actions. Masukkan password hanya ke GitHub repository secret.
 
 ## 8. Pemeriksaan sebelum rilis
 
