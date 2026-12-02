@@ -34,7 +34,7 @@ Jangan menyalin teks identik ke banyak halaman. Terangkan layanan, bahan, ukuran
 2. Buat `index.html` di folder tersebut dengan struktur semantik yang sama seperti halaman layanan lain.
 3. Gunakan URL konsisten, huruf kecil, dan tanda hubung. Hindari spasi, tanggal, dan perubahan slug setelah halaman dipublikasikan.
 4. Salin header dan footer dari halaman layanan yang sudah ada, lalu sesuaikan tautan relatifnya. Tambahkan tautan menuju halaman baru dari navigasi dan halaman yang relevan.
-5. Tambahkan URL publik halaman tersebut ke `sitemap.xml` setelah domain diketahui.
+5. Tambahkan URL kanonis halaman baru ke `sitemap.xml` pada domain `https://fannaniaoc.xo.je`.
 
 ## 4. Menambah foto portofolio
 
@@ -71,10 +71,11 @@ Untuk setiap halaman yang dapat diakses publik:
 - Tulis `<title>` yang unik dan ringkas, serta deskripsi meta yang sesuai isi halaman.
 - Gunakan satu `<h1>`, subjudul yang teratur, tautan internal yang relevan, dan teks gambar yang membantu.
 - Isi fakta bisnis yang dapat diverifikasi: nama usaha, alamat/area, jam kerja, nomor kontak, jenis mesin, bahan, dan kemampuan produksi. Jangan mengarang klaim.
-- Setelah domain final ditetapkan, masukkan URL domain absolut ke `sitemap.xml`; perbarui `robots.txt` dengan alamat sitemap penuh.
+- Domain saat ini `https://fannaniaoc.xo.je`; canonical setiap halaman, `robots.txt`, dan `sitemap.xml` mengarah ke domain ini.
+- File verifikasi Google Search Console harus tetap bernama `google4efd4a02e231c2b2.html` dan berada di root agar URL verifikasinya `/google4efd4a02e231c2b2.html`.
 - Jika URL atau domain berubah, periksa tautan internal, canonical (jika dipakai), sitemap, profil bisnis, dan tautan yang telah dibagikan.
 
-Sebelum domain ditentukan, `robots.txt` dan `sitemap.xml` dapat tetap kosong. Jangan menerbitkan placeholder domain atau canonical yang tidak valid.
+Jika domain berubah, perbarui canonical semua halaman, `robots.txt`, `sitemap.xml`, serta URL property di Google Search Console. Unggah file verifikasi Google ke root domain tanpa mengubah nama atau isinya.
 
 ## 7. Publikasi dan pembaruan
 
