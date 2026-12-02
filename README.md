@@ -35,7 +35,7 @@ Folder halaman memakai `index.html` agar URL-nya ringkas, misalnya `/layanan/cnc
 ## Publikasi
 
 - **GitHub Pages:** unggah proyek ke repositori dan pilih branch/folder publikasi yang berisi `index.html` di root-nya.
-- **InfinityFree:** unggah isi folder proyek langsung ke `htdocs`/`public_html` domain, bukan folder pembungkus proyek.
+- **InfinityFree:** workflow GitHub Actions tersedia di `.github/workflows/deploy-infinityfree.yml`. Tambahkan rahasia FTP dan variabel direktori server di pengaturan Actions repo agar setiap push ke `main` mengunggah situs melalui FTPS.
 
 Font Awesome dan Google Fonts dimuat dari CDN sehingga membutuhkan koneksi internet. Foto Unsplash juga dimuat dari internet. Jika perlu semua aset dilayani sendiri, simpan berkas gambar/font di dalam proyek dan ganti URL sumbernya.
 
